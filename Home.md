@@ -1,5 +1,3 @@
-Here is a draft wiki overview for the TESS photometric analysis project:
-
 # TESS Photometry Analysis Wiki
 
 ## Overview
@@ -42,4 +40,3 @@ GitHub for version control. Modular code for ease of maintenance. Logging and do
 - [Photometry guide](https://photutils.readthedocs.io/en/stable/photometry.html) 
 - [FITS data format](https://fits.gsfc.nasa.gov/fits_documentation.html)
 
-Let me know if you would like me to expand or modify this TESS photometry wiki overview!
